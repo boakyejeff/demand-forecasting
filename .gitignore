@@ -1,0 +1,42 @@
+﻿# Data
+data/*.csv
+data/*.parquet
+
+# Models
+models/*.joblib
+models/*.pkl
+models/*.txt
+
+# Outputs
+outputs/*.png
+outputs/*.html
+outputs/*.pdf
+!outputs/*.png
+!outputs/model_metrics.csv
+
+# Python
+__pycache__/
+*.py[cod]
+*.class
+*.so
+.Python
+env/
+venv/
+.venv/
+*.egg-info/
+dist/
+build/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
